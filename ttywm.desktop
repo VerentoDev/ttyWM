@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=ttyWM
+GenericName=Bare Console
+Comment=Минимальный WM: только полноэкранная консоль, ничего больше
+Exec=/usr/local/bin/ttyWM
+TryExec=/usr/local/bin/ttyWM
+Icon=utilities-terminal
+Terminal=false
+DesktopNames=ttyWM
